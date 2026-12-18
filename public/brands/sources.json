@@ -1,0 +1,9 @@
+{
+  "openai.svg": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/openai.svg",
+  "google.svg": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/google-color.svg",
+  "claude.svg": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/claude-color.svg",
+  "netflix.svg": "https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/svg/netflix.svg",
+  "grammarly.svg": "https://cdn.jsdelivr.net/gh/gilbarbara/logos/logos/grammarly-icon.svg",
+  "canva.png": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/canva.png",
+  "quillbot.png": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Quillbot.png"
+}
